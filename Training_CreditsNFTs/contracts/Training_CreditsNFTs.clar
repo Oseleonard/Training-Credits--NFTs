@@ -162,7 +162,6 @@
     none
   )
 )
-
 ;; Helper function to convert uint to ascii (simplified)
 (define-private (uint-to-ascii (value uint))
   "metadata"
