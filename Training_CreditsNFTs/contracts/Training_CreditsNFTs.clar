@@ -50,7 +50,6 @@
     registration-time: uint
   }
 )
-
 ;; Data provider registry
 (define-map data-providers
   principal
