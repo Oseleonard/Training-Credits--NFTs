@@ -241,7 +241,6 @@
     (ok new-bundle-id)
   )
 )
-
 ;; Minting functions
 
 (define-public (mint-credit
