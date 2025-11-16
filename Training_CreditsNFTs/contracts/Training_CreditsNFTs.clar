@@ -71,7 +71,6 @@
     model-info: (string-ascii 200)
   }
 )
-
 ;; Credit bundles for bulk purchases
 (define-map credit-bundles
   uint
