@@ -394,7 +394,6 @@
 )
 
 ;; Transfer function (before burning)
-
 (define-public (transfer
   (token-id uint)
   (sender principal)
