@@ -39,7 +39,6 @@
     burn-time: (optional uint)
   }
 )
-
 ;; AI Company registry and verification
 (define-map verified-companies
   principal
