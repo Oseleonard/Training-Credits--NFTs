@@ -326,7 +326,6 @@
 )
 
 ;; Burn functions
-
 (define-public (burn-credit
   (token-id uint)
   (data-used (string-ascii 500))
